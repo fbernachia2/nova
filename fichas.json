@@ -1,0 +1,92 @@
+{
+  "AL29": {
+    "ley": "Nacional",
+    "venc": "2029-07-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 1394901484,
+    "montoResidual": 976431038.8,
+    "amort": "La amortización se efectuará en DIEZ (10) cuotas semestrales iguales el 9 de enero y el 9 de julio de cada año, con la primera cuota el 9 de enero de 2025 y la última cuota el 9 de julio de 2029.\nLa totalidad de las condiciones definitivas de la presente emisión constan en la Resolución N° 381/2020 del Ministerio de Economía de la Nación publicada el 18.08.2020 en el Boletín Oficial.",
+    "interes": "Devengarán intereses, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, a una tasa del 1%  nominal anual. Las fechas de pago de interess son el 9 de enero y el 9 de julio de cada año, comenzando el 9.07.21."
+  },
+  "AL30": {
+    "ley": "Nacional",
+    "venc": "2030-07-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 13102738119,
+    "montoResidual": 9433971445.68,
+    "amort": "La amortización se efectuará en TRECE (13) cuotas semestrales, siendo la primera cuota representativa del 4% del capital, y las restantes doce equivalentes al 8% cada una, pagaderas el 9 de enero y 9 de julio de cada año, con la primera cuota el 9 de\njulio de 2024 y la última cuota el 9 de julio de 2030.\nLa totalidad de las condiciones definitivas de la presente emisión constan en la Resolución N° 381/2020 del Ministerio de Economía de la Nación publicada el 18.08.2020 en el Boletín Oficial.",
+    "interes": "Devengarán intereses, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, de acuerdo con las siguientes tasas anuales:\ni. Del 4 de septiembre de 2020 (inclusive) al 9 de julio de 2021 (exclusive): 0,125%.\nii. Del 9 de julio de 2021 (inclusive) al 9 de julio de 2023 (exclusive): 0,50%.\niii. Del 9 de julio de 2023 (inclusive) al 9 de julio de 2027 (exclusive): 0,75%.\niv. Del 9 de julio de 2027 al vencimiento: 1,75%."
+  },
+  "AL35": {
+    "ley": "Nacional",
+    "venc": "2035-07-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 15853668801,
+    "montoResidual": 15853668801,
+    "amort": "La amortización se efectuará en 10 cuotas semestrales iguales el 9 de enero y 9 de julio de cada año, con la primera cuota el 9 de enero de 2031 y la última cuota el 9 de julio de 2035.\nLa totalidad de las condiciones definitivas de la presente emisión constan en la Resolución N° 381/2020 del Ministerio de Economía de la Nación publicada el 18.08.2020 en el Boletín Oficial.",
+    "interes": "Devengarán intereses, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, de acuerdo con las siguientes tasas anuales:\ni.Del 4 de septiembre de 2020 (inclusive) al 9 de julio de 2021 (exclusive): 0,125%.\nii. Del 9 de julio de 2021 (inclusive) al 9 de julio de 2022 (exclusive): 1,125%.\niii. Del 9 de julio de 2022 (inclusive) al 9 de julio de 2023 (exclusive): 1,50%.\niv. Del 9 de julio de 2023 (inclusive) al 9 de julio de 2024 (exclusive): 3,625%.\nv. Del 9 de julio de 2024 (inclusive) al 9 de julio de 2027 (exclusive): 4,125%.\nvi. Del 9 de julio de 2027 (inclusive) al 9 de julio de 2028 (exclusive): 4,75%.\nvii. Del 9 de julio de 2028 (inclusive) al vencimiento: 5,00%.."
+  },
+  "AL41": {
+    "ley": "Nacional",
+    "venc": "2041-07-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 1542233749,
+    "montoResidual": 1542233749,
+    "amort": "La amortización se efectuará en 28 cuotas semestrales iguales el 9 de enero y 9 de julio de cada año, con la primera cuota el 9 de enero de 2028 y la última cuota el 9 de julio de 2041.\nLa totalidad de las condiciones definitivas de la presente emisión constan en la Resolución N° 381/2020 del Ministerio de Economía de la Nación publicada el 18.08.2020 en el Boletín Oficial.",
+    "interes": "Devengarán intereses, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, de acuerdo con las siguientes tasas anuales:\ni. Del 4 de septiembre de 2020 (inclusive) al 9 de julio de 2021 (exclusive): 0,125%.\nii. Del 9 de julio de 2021 (inclusive) al 9 de julio de 2022 (exclusive): 2,50%.\niii. Del 9 de julio de 2022 (inclusive) al 9 de julio de 2029 (exclusive): 3,50%.\niv. Del 9 de julio de 2029 (inclusive) al vencimiento: 4,875%."
+  },
+  "GD29": {
+    "ley": "Extranjera",
+    "venc": "2029-07-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 2635028710,
+    "montoResidual": 1844520097,
+    "amort": "En 10 cuotas semestrales iguales el 9 de enero y 9 de julio de cada año, la primera el 9.01.25 y la última el 9.07.29.\nLa totalidad de las condiciones de la presente emisión constan el citado Decreto 676/2020 y en su rectificatoria, esto es el Decreto 701/2020, publicados el 16.08.2020 y el 28.08.2020 respectivamente en el Boletín Oficial.",
+    "interes": "Devengarán intereses semestrales, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, de acuerdo con las siguientes tasas anuales: \nDel 4 de septiembre de 2020 (inclusive) al 9 de julio de 2029 (exclusive): 1,00%. \nLas fechas de pago son el 9 de enero y el 9 de julio de cada año, comenzando el 9 de julio del 2021."
+  },
+  "GD30": {
+    "ley": "Extranjera",
+    "venc": "2030-07-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 13587430959,
+    "montoResidual": 9782950290.48,
+    "amort": "En 13 cuotas semestrales, siendo la primera cuota representativa del 4% del capital, y las restantes doce equivalentes al 8% cada una, el 9 de enero y 9 de julio de cada año, con la primera cuota el 9 de julio de 2024 y la última cuota el 9 de julio de 2030. \nLa totalidad de las condiciones de la presente emisión constan el Decreto 676/2020 y en su rectificatoria, esto es el Decreto 701/2020, publicados el 16.08.2020 y el 28.08.2020 respectivamente en el Boletín Oficial.",
+    "interes": "Devengarán intereses semestrales, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, de acuerdo con las siguientes tasas anuales: \ni. Del 4 de septiembre de 2020 (inclusive) al 9 de julio de 2021 (exclusive): 0,125%. \nii. Del 9 de julio de 2021 (inclusive) al 9 de julio de 2023 (exclusive): 0,50%. \niii. Del 9 de julio de 2023 (inclusive) al 9 de julio de 2027 (exclusive): 0,75%. \niv. Del 9 de julio de 2027 (inclusive) al 9 de julio de 2030 (exclusive): 1,75%. \nLas fechas de pago de intereses son el 9 de enero y el 9 de julio de cada año, comenzando el 9 de julio del 2021."
+  },
+  "GD35": {
+    "ley": "Extranjera",
+    "venc": "2035-07-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 20501717797,
+    "montoResidual": 20501717797,
+    "amort": "En 10 cuotas semestrales iguales el 9 de enero y 9 de julio de cada año, con la primera cuota el 9 de enero de 2031 y la última cuota\nel 9 de julio de 2035. \nLa totalidad de las condiciones de la presente emisión constan el citado Decreto 676/2020 y en su rectificatoria, esto es el Decreto 701/2020, publicados el 16.08.2020 y el 28.08.2020 respectivamente en el Boletín Oficial.",
+    "interes": "Devengarán intereses semestrales, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, de acuerdo con las siguientes tasas anuales: \ni. Del 4 de septiembre de 2020 (inclusive) al 9 de julio de 2021 (exclusive): 0,125%. \nii. Del 9 de julio de 2021 (inclusive) al 9 de julio de 2022 (exclusive): 1,125%. \niii. Del 9 de julio de 2022 (inclusive) al 9 de julio de 2023 (exclusive): 1,50%. \niv. Del 9 de julio de 2023 (inclusive) al 9 de julio de 2024 (exclusive): 3,625%. \nv. Del 9 de julio de 2024 (inclusive) al 9 de julio de 2027 (exclusive): 4,125%. \nvi. Del 9 de julio de 2027 (inclusive) al 9 de julio de 2028 (exclusive): 4,75%. \nvii. Del 9 de julio de 2028 (inclusive) al 9 de julio de 2035 (exclusive): 5,00%.\nLas fechas de pago de intereses son el 9 de enero y el 9 de julio de cada año, comenzando el 9 de julio del 2021."
+  },
+  "GD38": {
+    "ley": "Extranjera",
+    "venc": "2038-01-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 11405065267,
+    "montoResidual": 11405065267,
+    "amort": "En 22 cuotas semestrales iguales el 9 de enero y el 9 de julio de cada año, con la primera cuota el 9 de julio de 2027 y la última\ncuota el 9 de enero de 2038. \nLa totalidad de las condiciones de la presente emisión constan el citado Decreto 676/2020 y en su rectificatoria, esto es el Decreto 701/2020, publicados el 16.08.2020 y el 28.08.2020 respectivamente en el Boletín Oficial.",
+    "interes": "Devengarán intereses semestrales, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, de acuerdo con las siguientes tasas anuales: \nI. Del 4 de septiembre de 2020 (inclusive) al 9 de julio de 2021 (exclusive): 0,125%. \nii. Del 9 de julio de 2021 (inclusive) al 9 de julio de 2022 (exclusive): 2,00%. \niii. Del 9 de julio de 2022 (inclusive) al 9 de julio de 2023 (exclusive): 3,875%. \niv. Del 9 de julio de 2023 (inclusive) al 9 de julio de 2024 (exclusive): 4,25%. \nv. Del 9 de julio de 2024 (inclusive) al vencimiento (exclusive): 5,00%.\nLas fechas de pago de intereses son el 9 de enero y el 9 de julio de cada año, comenzando el 9 de julio del 2021."
+  },
+  "GD41": {
+    "ley": "Extranjera",
+    "venc": "2041-07-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 10482111279,
+    "montoResidual": 10482111279,
+    "amort": "En 28 cuotas semestrales iguales el 9 de enero y 9 de julio de cada año, con la primera cuota el 9 de enero de 2028 y la última\ncuota el 9 de julio de 2041. \nLa totalidad de las condiciones de la presente emisión constan el citado Decreto 676/2020 y en su rectificatoria, esto es el Decreto 701/2020, publicados el 16.08.2020 y el 28.08.2020 respectivamente en el Boletín Oficial.",
+    "interes": "Devengarán intereses semestrales, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, de acuerdo con las siguientes tasas anuales: \nI. Del 4 de septiembre de 2020 (inclusive) al 9 de julio de 2021 (exclusive): 0,125%. \nii. Del 9 de julio de 2021 (inclusive) al 9 de julio de 2022 (exclusive): 2,50%. \niii. Del 9 de julio de 2022 (inclusive) al 9 de julio de 2029 (exclusive): 3,50%. \niv. Del 9 de julio de 2029 (inclusive) al 9 de julio de 2041 (exclusive): 4,875%.\nLas fechas de pago de intereses son el 9 de enero y el 9 de julio de cada año, comenzando el 9 de julio del 2021."
+  },
+  "GD46": {
+    "ley": "Extranjera",
+    "venc": "2046-07-09 00:00:00.0",
+    "emis": "2020-09-04 00:00:00.0",
+    "montoNominal": 2091997124,
+    "montoResidual": 1949532119.86,
+    "amort": "En 44 cuotas semestrales iguales el 9 de enero y 9 de julio de cada año, con la primera cuota el 9 de enero de 2025 y la última cuota el 9 de julio de 2046.\nLa totalidad de las condiciones de la presente emisión constan el citado Decreto 676/2020 y en su rectificatoria, esto es el Decreto 701/2020, publicados el 16.08.2020 y el 28.08.2020 respectivamente en el Boletín Oficial.",
+    "interes": "Devengarán intereses semestrales, sobre la base de un año de 360 días integrado por 12 meses de 30 días cada uno, de acuerdo con las siguientes tasas anuales: \nI. Del 4 de septiembre de 2020 (inclusive) al 9 de julio de 2021 (exclusive): 0,125%. \nii. Del 9 de julio de 2021 (inclusive) al 9 de julio de 2022 (exclusive): 1,125%. \niii. Del 9 de julio de 2022 (inclusive) al 9 de julio de 2023 (exclusive): 1,50%. \niv. Del 9 de julio de 2023 (inclusive) al 9 de julio de 2024 (exclusive): 3,625%. \nv. Del 9 de julio de 2024 (inclusive) al 9 de julio de 2027 (exclusive): 4,125%. \nvi. Del 9 de julio de 2027 (inclusive) al 9 de julio de 2028 (exclusive): 4,375%. \nvii. Del 9 de julio de 2028 (inclusive) al 9 de julio de 2046 (exclusive): 5,00%.\nLas fechas de pago de intereses son el 9 de enero y el 9 de julio de cada año, comenzando el 9 de julio del 2021."
+  }
+}
